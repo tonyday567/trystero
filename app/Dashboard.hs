@@ -121,7 +121,7 @@ row user (repo, s) =
 dashHeader :: String
 dashHeader =
   "# trystero dashboard\n\n"
-    <> "CI status, open issues/PRs, Hackage and Stackage presence for the 27 substrate packages.\n\n"
+    <> "CI status, open issues/PRs, Hackage and Stackage presence for the 26 substrate packages.\n\n"
     <> "| Name | Issues | PRs | Status | Hackage | Stackage |\n"
     <> "| ---- | ------ | --- | ------ | ------- | -------- |\n"
 
@@ -131,7 +131,6 @@ repos =
     ("numhask-space", CI_Hackage),
     ("harpie", CI_Hackage),
     ("circuits", CI_Hackage),
-    ("circuits-agent", CI_Only),
     ("circuits-chu", CI_Only),
     ("circuits-diagrams", CI_Only),
     ("circuits-diff", CI_Only),
