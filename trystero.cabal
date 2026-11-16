@@ -51,7 +51,6 @@ library
     base >=4.20 && <5,
     chart-svg >=0.8 && <0.9,
     circuits >=0.3 && <0.4,
-    circuits-agent >=0.1 && <0.2,
     circuits-chu >=0.3 && <0.4,
     circuits-diagrams >=0.1 && <0.2,
     circuits-diff >=0.1 && <0.2,
