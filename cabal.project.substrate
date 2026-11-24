@@ -1,4 +1,5 @@
 packages:
+  ../bus-flow/bus-flow.cabal
   ../chart-svg/chart-svg.cabal
   ../circuits-chu/circuits-chu.cabal
   ../circuits-diagrams/circuits-diagrams.cabal
@@ -12,6 +13,7 @@ packages:
   ../circuits-parser/circuits-parser.cabal
   ../circuits-pca/circuits-pca.cabal
   ../circuits-prob/circuits-prob.cabal
+  ../circuits-rel/circuits-rel.cabal
   ../circuits-rl/circuits-rl.cabal
   ../circuits-stats/circuits-stats.cabal
   ../circuits/circuits.cabal
