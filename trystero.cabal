@@ -67,6 +67,7 @@ library
     circuits-prob >=0.1 && <0.2,
     circuits-rl >=0.1 && <0.2,
     circuits-stats >=0.1 && <0.2,
+    circuits-stm >=0.1 && <0.2,
     circuits-sysl >=0.1 && <0.2,
     formatn >=0.3 && <0.4,
     free-agent >=0.1 && <0.2,

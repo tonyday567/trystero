@@ -16,6 +16,7 @@ packages:
   ../circuits-rel/circuits-rel.cabal
   ../circuits-rl/circuits-rl.cabal
   ../circuits-stats/circuits-stats.cabal
+  ../circuits-stm/circuits-stm.cabal
   ../circuits/circuits.cabal
   ../formatn/formatn.cabal
   ../free-agent/free-agent.cabal

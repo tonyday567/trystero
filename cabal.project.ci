@@ -83,6 +83,11 @@ source-repository-package
 
 source-repository-package
   type: git
+  location: https://github.com/tonyday567/circuits-stm.git
+  tag: main
+
+source-repository-package
+  type: git
   location: https://github.com/tonyday567/formatn.git
   tag: main
 

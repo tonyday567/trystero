@@ -15,7 +15,7 @@ import Circuit.LLM.GPT ()
 import Circuit.Learn.Para ()
 import Circuit.Log (LogConfig, defaultLogConfig)
 import Circuit.Logics ()
-import Circuit.Machine (Moore, scan)
+import Circuit.Channel (Moore)
 import Circuit.Mat (Mat)
 import Circuit.Meter (Meter)
 import Circuit.PCA ()
@@ -24,7 +24,8 @@ import Circuit.Poly.StringDiagram ()
 import Circuit.Post (Post, mkPost)
 import Circuit.Prob ()
 import Circuit.RL.GridWorld ()
-import Circuit.Stats (ma)
+import Circuit.STM (Queue)
+import Circuit.Stats (ma, scan)
 import Circuit.SysL ()
 import Data.FormatN ()
 import Data.Functor.Identity (Identity)
@@ -50,6 +51,8 @@ greenLights = do
   print (array [2, 2] [1, 2, 3, 4] :: Array Int)
   putStrLn "circuits-stats: green"
   print (scan (ma 0.1) [1, 2, 3 :: Double])
+  putStrLn "circuits-stm: green"
+  print (Proxy :: Proxy (Queue Int))
   putStrLn "circuits: green"
   print (Proxy :: Proxy (Moore (,) Double (->) Double Double))
   putStrLn "circuits-diagrams: green"
