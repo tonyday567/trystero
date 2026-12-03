@@ -8,6 +8,7 @@
 module Trystero (greenLights) where
 
 import Chart ()
+import Circuit.Channel (Moore)
 import Circuit.Chu (Chu)
 import Circuit.Diff.Circuit qualified as CDD
 import Circuit.Inference.Prob ()
@@ -15,7 +16,6 @@ import Circuit.LLM.GPT ()
 import Circuit.Learn.Para ()
 import Circuit.Log (LogConfig, defaultLogConfig)
 import Circuit.Logics ()
-import Circuit.Channel (Moore)
 import Circuit.Mat (Mat)
 import Circuit.Meter (Meter)
 import Circuit.PCA ()
@@ -68,7 +68,7 @@ greenLights = do
   putStrLn "circuits-meter: green"
   print (Proxy :: Proxy (Meter Identity () () ()))
   putStrLn "circuits: Post green"
-  print (mkPost "substrate" ["agent"] "hello" :: Post Text Text)
+  print (mkPost 0 ["substrate"] ["agent"] "hello" :: Post Text Text)
   putStrLn "circuits-chu: green"
   print (Proxy :: Proxy (Chu (,) Bool (->) () ()))
   putStrLn "chart-svg: green"
