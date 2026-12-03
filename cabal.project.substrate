@@ -1,5 +1,4 @@
 packages:
-  ../bus-flow/bus-flow.cabal
   ../chart-svg/chart-svg.cabal
   ../circuits-chu/circuits-chu.cabal
   ../circuits-diagrams/circuits-diagrams.cabal
