@@ -21,7 +21,7 @@ import Circuit.Meter (Meter)
 import Circuit.PCA ()
 import Circuit.Parser (Parser, These, char, runParserIdentity)
 import Circuit.Poly.StringDiagram ()
-import Circuit.Post (Post, pendingPost)
+import Circuit.Post (OPost (..), Post, closePost)
 import Circuit.Prob ()
 import Circuit.RL.GridWorld ()
 import Circuit.STM (Queue)
@@ -69,7 +69,7 @@ greenLights = do
   putStrLn "circuits-meter: green"
   print (Proxy :: Proxy (Meter Identity () () ()))
   putStrLn "circuits: Post green"
-  print (pendingPost ["substrate"] ["agent"] "hello" 0 :: Post Natural [] Text Text)
+  print (closePost 0 (OPost ["substrate"] ["agent"] [] "hello") :: Post Natural [] Text Text)
   putStrLn "circuits-chu: green"
   print (Proxy :: Proxy (Chu (,) Bool (->) () ()))
   putStrLn "chart-svg: green"
