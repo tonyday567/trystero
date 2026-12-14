@@ -74,7 +74,7 @@ library
     harpie >=0.3 && <0.4,
     markup-parse >=0.3 && <0.4,
     numhask >=0.14 && <0.15,
-    numhask-space >=0.13 && <0.15,
+    numhask-space >=0.13 && <0.16,
     prettychart >=0.4 && <0.5,
     text >=1.2 && <2.2,
 
