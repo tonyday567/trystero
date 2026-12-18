@@ -76,7 +76,7 @@ stackagePackages :: [String]
 stackagePackages =
   [ "numhask",
     "numhask-space",
-    "harpie",
+    "numhask-array",
     "chart-svg",
     "formatn",
     "markup-parse",
@@ -129,7 +129,7 @@ repos :: [(String, Status)]
 repos =
   [ ("numhask", CI_Hackage),
     ("numhask-space", CI_Hackage),
-    ("harpie", CI_Hackage),
+    ("numhask-array", CI_Hackage),
     ("circuits", CI_Hackage),
     ("circuits-chu", CI_Only),
     ("circuits-diagrams", CI_Only),

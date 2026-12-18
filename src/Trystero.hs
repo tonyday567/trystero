@@ -32,9 +32,9 @@ import Data.Functor.Identity (Identity)
 import Data.Proxy (Proxy (..))
 import Data.Text (Text)
 import FreeAgent.Bus ()
-import Harpie.Array (Array, array)
 import MarkupParse ()
 import Net ()
+import NumHask.Array (Array, array)
 import NumHask.Prelude (one)
 import NumHask.Space (Point (..))
 import Numeric.Natural (Natural)
@@ -48,7 +48,7 @@ greenLights = do
   print (Proxy :: Proxy (CDD.Diff Double Double))
   putStrLn "numhask-space: green"
   print (Point 1 2 :: Point Int)
-  putStrLn "harpie: green"
+  putStrLn "numhask-array: green"
   print (array [2, 2] [1, 2, 3, 4] :: Array Int)
   putStrLn "circuits-stats: green"
   print (scan (ma 0.1) [1, 2, 3 :: Double])

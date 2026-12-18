@@ -19,7 +19,7 @@ packages:
   ../circuits/circuits.cabal
   ../formatn/formatn.cabal
   ../free-agent/free-agent.cabal
-  ../harpie/harpie.cabal
+  ../numhask-array/numhask-array.cabal
   ../circuits-logics/circuits-logics.cabal
   ../markup-parse/markup-parse.cabal
   ../circuits-net/circuits-net.cabal
