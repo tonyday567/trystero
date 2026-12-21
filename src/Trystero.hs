@@ -22,7 +22,7 @@ import Circuit.PCA ()
 import Circuit.Parser (Parser, These, char, runParserIdentity)
 import Circuit.Post (OPost (..), Post, closePost)
 import Circuit.Prob ()
-import Circuit.RL.GridWorld ()
+import Circuit.RL.Bellman (backup)
 import Circuit.STM (Queue)
 import Circuit.Stats (ma, scan)
 import Circuit.SysL ()
@@ -76,6 +76,7 @@ greenLights = do
   putStrLn "circuits-inference: green"
   putStrLn "circuits-learn: green"
   putStrLn "circuits-rl: green"
+  print (backup (\s -> fromIntegral s :: Double) (\_ s -> s + 1) 0.5 () (\s -> fromIntegral s) (2 :: Int))
   putStrLn "formatn: green"
   putStrLn "free-agent: green"
   putStrLn "circuits-logics: green"
