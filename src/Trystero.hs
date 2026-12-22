@@ -14,7 +14,6 @@ import Circuit.Diff.Circuit qualified as CDD
 import Circuit.Inference.Prob ()
 import Circuit.LLM.GPT ()
 import Circuit.Learn.Para ()
-import Circuit.Log (LogConfig, defaultLogConfig)
 import Circuit.Logics ()
 import Circuit.Mat (Mat)
 import Circuit.Meter (Meter)
@@ -64,8 +63,6 @@ greenLights = do
   putStrLn "circuits-pca: green"
   putStrLn "circuits-prob: green"
   putStrLn "circuits-llm: green"
-  putStrLn "circuits-log: green"
-  print (defaultLogConfig :: LogConfig)
   putStrLn "circuits-meter: green"
   print (Proxy :: Proxy (Meter Identity () () ()))
   putStrLn "circuits: Post green"

@@ -57,7 +57,6 @@ library
     circuits-inference >=0.1 && <0.2,
     circuits-learn >=0.1 && <0.2,
     circuits-llm >=0.1 && <0.2,
-    circuits-log >=0.1 && <0.2,
     circuits-logics >=0.1 && <0.2,
     circuits-mat >=0.1 && <0.2,
     circuits-meter >=0.1 && <0.2,

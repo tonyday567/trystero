@@ -137,7 +137,6 @@ repos =
     ("circuits-inference", CI_Only),
     ("circuits-learn", CI_Only),
     ("circuits-llm", CI_Only),
-    ("circuits-log", CI_Only),
     ("circuits-mat", CI_Only),
     ("circuits-meter", CI_Only),
     ("circuits-parser", CI_Only),
