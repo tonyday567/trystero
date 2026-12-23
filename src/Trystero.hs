@@ -7,6 +7,7 @@
 -- the whole set compiles and links together.
 module Trystero (greenLights) where
 
+import Bus.Post (Post, stamp, unStamped)
 import Chart ()
 import Circuit.Channel (Moore)
 import Circuit.Chu (Chu, ChuUnit)
@@ -19,7 +20,6 @@ import Circuit.Mat (Mat)
 import Circuit.Meter (Meter)
 import Circuit.PCA ()
 import Circuit.Parser (Parser, These, char, runParserIdentity)
-import Circuit.Post (OPost (..), Post, closePost)
 import Circuit.Prob ()
 import Circuit.RL.Bellman (backup)
 import Circuit.STM (Queue)
@@ -36,7 +36,6 @@ import Net ()
 import NumHask.Array (Array, array)
 import NumHask.Prelude (one)
 import NumHask.Space (Point (..))
-import Numeric.Natural (Natural)
 import Prettychart ()
 
 greenLights :: IO ()
@@ -65,8 +64,8 @@ greenLights = do
   putStrLn "circuits-llm: green"
   putStrLn "circuits-meter: green"
   print (Proxy :: Proxy (Meter Identity () () ()))
-  putStrLn "circuits: Post green"
-  print (closePost 0 (OPost ["substrate"] ["agent"] [] "hello") :: Post Natural [] Text Text)
+  putStrLn "bus: Post green"
+  print (stamp 0 (unStamped ["substrate"] ["agent"] ([] :: [Int]) "hello") :: Post Int [] Text Text)
   putStrLn "circuits-chu: green"
   print (Proxy :: Proxy (Chu Bool (ChuUnit Bool) (ChuUnit Bool)))
   putStrLn "chart-svg: green"

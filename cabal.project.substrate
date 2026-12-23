@@ -1,5 +1,6 @@
 packages:
   ../chart-svg/chart-svg.cabal
+  ../bus/bus.cabal
   ../circuits-chu/circuits-chu.cabal
   ../circuits-diagrams/circuits-diagrams.cabal
   ../circuits-diff/circuits-diff.cabal
